@@ -72,4 +72,3 @@ The Lost and Found Application is a web-based system developed to help users rep
 ---
 
 
-VIT Vellore – SCORE
